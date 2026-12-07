@@ -17,7 +17,7 @@ RUN go mod init github.com/jhchen/ansize \
   && go mod tidy \
   && CGO_ENABLED=0 go build -o /go/bin/ansize .
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL maintainer "genzouw <genzouw@gmail.com>"
 
