@@ -23,4 +23,4 @@ permissions:
 
 jobs:
   trivy:
-    uses: genzouw/ci-workflows/.github/workflows/trivy.yml@3133fd029b477065a73537e5d77071611c42d48e # v2.0.3
+    uses: genzouw/ci-workflows/.github/workflows/trivy.yml@9458c8e897a76af2b1e28535282fce4668e3fa36 # v2.0.4
