@@ -28,4 +28,4 @@ permissions:
 
 jobs:
   hadolint:
-    uses: genzouw/ci-workflows/.github/workflows/hadolint.yml@b092cbf488b8f80cb14d26e9ea4c4008433f2e91 # v9.0.9
+    uses: genzouw/ci-workflows/.github/workflows/hadolint.yml@c80e523fc180d4e715290cffefeac25c06447aab # v9.0.10
