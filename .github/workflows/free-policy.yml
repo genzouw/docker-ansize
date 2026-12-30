@@ -21,4 +21,4 @@ permissions:
 jobs:
   free-policy:
     # enforce は既定の true。AGENTS.md 1 章の違反を検出した PR は job が失敗する。
-    uses: genzouw/ci-workflows/.github/workflows/free-policy.yml@b0685991b4f18613b06f5008d6f4e38372124ce8 # v9.0.5
+    uses: genzouw/ci-workflows/.github/workflows/free-policy.yml@b092cbf488b8f80cb14d26e9ea4c4008433f2e91 # v9.0.9
