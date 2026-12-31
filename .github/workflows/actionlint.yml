@@ -24,4 +24,4 @@ permissions:
 
 jobs:
   actionlint:
-    uses: genzouw/ci-workflows/.github/workflows/actionlint.yml@38160db27aa71b6024c3b98b66a3166ccf33220c # v10.0.0
+    uses: genzouw/ci-workflows/.github/workflows/actionlint.yml@c47d4ce548d38cd465ee60fc56316d21591b861d # v10.0.2
