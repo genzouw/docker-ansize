@@ -21,6 +21,9 @@ FROM alpine:3.25
 
 LABEL maintainer "genzouw <genzouw@gmail.com>"
 
+# ベースイメージに入っている busybox などを、修正版のあるパッケージへ更新する。
+RUN apk upgrade --no-cache
+
 COPY --from=builder /go/bin/ansize /go/bin/ansize
 COPY ./docker-entrypoint.sh /
 
