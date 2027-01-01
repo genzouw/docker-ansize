@@ -24,4 +24,4 @@ permissions:
 
 jobs:
   gitleaks:
-    uses: genzouw/ci-workflows/.github/workflows/gitleaks.yml@c92a15a424cf7839757e8510fd72db1045ad46ea # v12.0.0
+    uses: genzouw/ci-workflows/.github/workflows/gitleaks.yml@18b29657682fff15d02d2427c148f5c9fae4dae3 # v12.0.2
